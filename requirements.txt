@@ -1,0 +1,6 @@
+# requirements.txt for FastAPI demo
+fastapi
+uvicorn
+asyncpg
+sqlalchemy[asyncio]
+pydantic
